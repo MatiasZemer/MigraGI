@@ -1,0 +1,15 @@
+C:\Users\Matias Telechea\Desktop\Proyecto_MigraGI\MigraGI.Application\bin\Debug\net9.0\MigraGI.Application.deps.json
+C:\Users\Matias Telechea\Desktop\Proyecto_MigraGI\MigraGI.Application\bin\Debug\net9.0\MigraGI.Application.dll
+C:\Users\Matias Telechea\Desktop\Proyecto_MigraGI\MigraGI.Application\bin\Debug\net9.0\MigraGI.Application.pdb
+C:\Users\Matias Telechea\Desktop\Proyecto_MigraGI\MigraGI.Application\bin\Debug\net9.0\MigraGI.Domain.dll
+C:\Users\Matias Telechea\Desktop\Proyecto_MigraGI\MigraGI.Application\bin\Debug\net9.0\MigraGI.Domain.pdb
+C:\Users\Matias Telechea\Desktop\Proyecto_MigraGI\MigraGI.Application\obj\Debug\net9.0\MigraGI.Application.csproj.AssemblyReference.cache
+C:\Users\Matias Telechea\Desktop\Proyecto_MigraGI\MigraGI.Application\obj\Debug\net9.0\MigraGI.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Matias Telechea\Desktop\Proyecto_MigraGI\MigraGI.Application\obj\Debug\net9.0\MigraGI.Application.AssemblyInfoInputs.cache
+C:\Users\Matias Telechea\Desktop\Proyecto_MigraGI\MigraGI.Application\obj\Debug\net9.0\MigraGI.Application.AssemblyInfo.cs
+C:\Users\Matias Telechea\Desktop\Proyecto_MigraGI\MigraGI.Application\obj\Debug\net9.0\MigraGI.Application.csproj.CoreCompileInputs.cache
+C:\Users\Matias Telechea\Desktop\Proyecto_MigraGI\MigraGI.Application\obj\Debug\net9.0\MigraGI..553418EE.Up2Date
+C:\Users\Matias Telechea\Desktop\Proyecto_MigraGI\MigraGI.Application\obj\Debug\net9.0\MigraGI.Application.dll
+C:\Users\Matias Telechea\Desktop\Proyecto_MigraGI\MigraGI.Application\obj\Debug\net9.0\refint\MigraGI.Application.dll
+C:\Users\Matias Telechea\Desktop\Proyecto_MigraGI\MigraGI.Application\obj\Debug\net9.0\MigraGI.Application.pdb
+C:\Users\Matias Telechea\Desktop\Proyecto_MigraGI\MigraGI.Application\obj\Debug\net9.0\ref\MigraGI.Application.dll

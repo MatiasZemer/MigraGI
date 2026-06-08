@@ -1,0 +1,11 @@
+C:\Users\Matias Telechea\Desktop\Proyecto_MigraGI\MigraGI.Domain\bin\Debug\net9.0\MigraGI.Domain.deps.json
+C:\Users\Matias Telechea\Desktop\Proyecto_MigraGI\MigraGI.Domain\bin\Debug\net9.0\MigraGI.Domain.dll
+C:\Users\Matias Telechea\Desktop\Proyecto_MigraGI\MigraGI.Domain\bin\Debug\net9.0\MigraGI.Domain.pdb
+C:\Users\Matias Telechea\Desktop\Proyecto_MigraGI\MigraGI.Domain\obj\Debug\net9.0\MigraGI.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Matias Telechea\Desktop\Proyecto_MigraGI\MigraGI.Domain\obj\Debug\net9.0\MigraGI.Domain.AssemblyInfoInputs.cache
+C:\Users\Matias Telechea\Desktop\Proyecto_MigraGI\MigraGI.Domain\obj\Debug\net9.0\MigraGI.Domain.AssemblyInfo.cs
+C:\Users\Matias Telechea\Desktop\Proyecto_MigraGI\MigraGI.Domain\obj\Debug\net9.0\MigraGI.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Matias Telechea\Desktop\Proyecto_MigraGI\MigraGI.Domain\obj\Debug\net9.0\MigraGI.Domain.dll
+C:\Users\Matias Telechea\Desktop\Proyecto_MigraGI\MigraGI.Domain\obj\Debug\net9.0\refint\MigraGI.Domain.dll
+C:\Users\Matias Telechea\Desktop\Proyecto_MigraGI\MigraGI.Domain\obj\Debug\net9.0\MigraGI.Domain.pdb
+C:\Users\Matias Telechea\Desktop\Proyecto_MigraGI\MigraGI.Domain\obj\Debug\net9.0\ref\MigraGI.Domain.dll

@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "KBCQX8zPvvc=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Matias Telechea\\Desktop\\Proyecto_MigraGI\\MigraGI.API\\MigraGI.API.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Matias Telechea\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.12\\microsoft.aspnetcore.openapi.9.0.12.nupkg.sha512",
+    "C:\\Users\\Matias Telechea\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
